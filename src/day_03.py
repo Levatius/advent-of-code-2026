@@ -5,7 +5,7 @@ def parse(lines: list[str]) -> set[complex]:
     return {complex(a, b) for a, line in enumerate(lines) for b, char in enumerate(line) if char == "#"}
 
 
-def are_in_square(trees: set[complex], tree_a: complex, tree_b: complex):
+def are_in_square(trees: set[complex], tree_a: complex, tree_b: complex) -> bool:
     side_length = (tree_b - tree_a) * -1j
     return tree_a + side_length in trees and tree_b + side_length in trees
 

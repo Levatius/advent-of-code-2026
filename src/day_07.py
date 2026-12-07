@@ -9,7 +9,7 @@ class Equation(NamedTuple):
     value: complex
 
 
-def parse(lines: list[str]):
+def parse(lines: list[str]) -> list[Equation]:
     equations = []
     for line in lines:
         variables = re.findall(r"[A-Z]+", line)
@@ -28,7 +28,7 @@ def parse(lines: list[str]):
     return equations
 
 
-def solver(equations: list, target: str):
+def solver(equations: list[Equation], target: str):
     variables = sorted({var for equation in equations for var in equation.terms})
     indices = {var: i for i, var in enumerate(variables)}
 
@@ -45,9 +45,9 @@ def solver(equations: list, target: str):
     return f"{round(positions[target].real)},{round(positions[target].imag)}"
 
 
-def part_1(equations: list, target: str = "SHOVEL"):
+def part_1(equations: list[Equation], target: str = "SHOVEL"):
     return solver(equations, target)
 
 
-def part_2(equations: list, target: str = "X"):
+def part_2(equations: list[Equation], target: str = "X"):
     return solver(equations, target)
