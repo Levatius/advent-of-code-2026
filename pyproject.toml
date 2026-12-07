@@ -1,0 +1,18 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Collect the stars!"
+requires-python = ">=3.15"
+dependencies = [
+    "advent-of-code-data==2.2.1",
+    "networkx==3.7",
+    "numpy==2.5.5",
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+addopts = "-s"

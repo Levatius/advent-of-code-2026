@@ -1,0 +1,42 @@
+[
+  {
+    "input": "obbvb",
+    "part_1": 16,
+    "part_2": null
+  },
+  {
+    "input": "roygbv",
+    "part_1": 11,
+    "part_2": null
+  },
+  {
+    "input": "vbgyor",
+    "part_1": 30,
+    "part_2": null
+  },
+  {
+    "input": "vvvvvv",
+    "part_1": 35,
+    "part_2": null
+  },
+  {
+    "input": "rybryb",
+    "part_1": null,
+    "part_2": 32
+  },
+  {
+    "input": "vrvbvg",
+    "part_1": null,
+    "part_2": 33
+  },
+  {
+    "input": "groovyyoyo",
+    "part_1": null,
+    "part_2": 55
+  },
+  {
+    "input": "roygbvroygbvroygbv",
+    "part_1": null,
+    "part_2": 103
+  }
+]
