@@ -9,8 +9,9 @@ class Parameters(NamedTuple):
 
 
 def parse(lines: list[str]) -> Parameters:
+    seed, start, length = [line.split()[-1] for line in lines]
     # 1-based index start is converted to 0-based index start
-    return Parameters(lines[0].split(": ")[1], int(lines[1].split(": ")[1]) - 1, int(lines[2].split(": ")[1]))
+    return Parameters(seed, int(start) - 1, int(length))
 
 
 def reduce_to_seed(m: int, seed: str) -> str:
