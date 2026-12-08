@@ -14,8 +14,7 @@ def press_button(button: str, number: int) -> int:
         case b if b.startswith("*"):
             number *= int(b[1])
         case b if b.startswith("/"):
-            value = int(b[1])
-            number //= value
+            number //= int(b[1])
         case b if b[1:-1] == "->":
             number = int(str(number).replace(b[0], b[-1]))
         case _:

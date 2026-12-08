@@ -15,4 +15,4 @@ dependencies = [
 line-length = 120
 
 [tool.pytest.ini_options]
-addopts = "-s"
+addopts = "-s --day latest"
